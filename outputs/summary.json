@@ -1,0 +1,45 @@
+{
+  "transactions": 15350,
+  "vendors": 80,
+  "injected_total": 350,
+  "duplicate": {
+    "injected": 150,
+    "detected": 150,
+    "extra_flags": 4,
+    "recall": 1.0,
+    "precision": 0.974
+  },
+  "threshold": {
+    "injected": 200,
+    "detected": 200,
+    "extra_flags": 35,
+    "recall": 1.0,
+    "precision": 0.851
+  },
+  "combined": {
+    "injected": 350,
+    "detected": 350,
+    "extra_flags": 39,
+    "recall": 1.0,
+    "precision": 0.9
+  },
+  "weekend_flags": 463,
+  "benford_overall": {
+    "chi2": 18.315,
+    "p_value": 0.019,
+    "mad": 0.0026,
+    "n": 15350
+  },
+  "vendor_ranking": {
+    "planted_high_risk_vendors": 14,
+    "planted_in_top_14_by_score": 14,
+    "planted_in_top_14_by_raw_count": 11,
+    "spearman_volume_vs_raw_flags": 0.72,
+    "spearman_volume_vs_score": -0.18,
+    "tier_counts": {
+      "Low": 66,
+      "High": 12,
+      "Medium": 2
+    }
+  }
+}
